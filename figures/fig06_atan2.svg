@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="378.762313pt" height="169.496438pt" viewBox="0 0 378.762313 169.496438" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T22:57:47.448235</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 169.496438 
+L 378.762313 169.496438 
+L 378.762313 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 8.862313 94.592438 
+L 371.562313 94.592438 
+" clip-path="url(#p2376bcec2b)" style="fill: none; stroke: #94a3b8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 190.212312 162.296438 
+L 190.212312 7.544438 
+" clip-path="url(#p2376bcec2b)" style="fill: none; stroke: #94a3b8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 191.874835 93.484089 
+Q 226.481897 70.412715 259.41449 48.457653 
+" style="fill: none; stroke: #2563eb; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 253.201847 49.234233 
+L 259.41449 48.457653 
+L 256.308169 53.893715 
+z
+" style="fill: #2563eb; stroke: #2563eb; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #2563eb" transform="translate(266.379312 36.828141)">(3, 2)</text>
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #2563eb" transform="translate(266.379312 48.830094)">atan(y/x) = 33.7°</text>
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #2563eb" transform="translate(266.379312 60.832047)">atan2(y, x) = 33.7°</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 188.54979 95.700786 
+Q 153.942728 118.77216 121.010135 140.727222 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 127.222778 139.950642 
+L 121.010135 140.727222 
+L 124.116456 135.29116 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(79.945312 133.548141)">(-3, -2)</text>
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(26.520312 145.550094)">atan(y/x) = 33.7°</text>
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(7.2 157.552047)">atan2(y, x) = -146.3°</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="190.212312" y="14.798438" transform="rotate(-0 190.212312 14.798438)">Same ratio y/x = 2/3, opposite directions</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2376bcec2b">
+   <rect x="8.862313" y="7.544438" width="362.7" height="154.752"/>
+  </clipPath>
+ </defs>
+</svg>

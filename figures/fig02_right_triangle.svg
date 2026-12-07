@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="363.84pt" height="213.938979pt" viewBox="0 0 363.84 213.938979" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T22:57:47.382322</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.938979 
+L 363.84 213.938979 
+L 363.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 23.328 174.482979 
+L 238.368 174.482979 
+L 238.368 45.458979 
+L 23.328 174.482979 
+" clip-path="url(#p87901f3bfd)" style="fill: none; stroke: #0f172a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 224.928 174.482979 
+L 224.928 161.042979 
+L 238.368 161.042979 
+" clip-path="url(#p87901f3bfd)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 66.336 174.482979 
+L 66.333384 174.008655 
+L 66.325538 173.534388 
+L 66.312461 173.060237 
+L 66.294155 172.586259 
+L 66.270624 172.112511 
+L 66.241869 171.639052 
+L 66.207894 171.165939 
+L 66.168703 170.693229 
+L 66.124302 170.22098 
+L 66.074694 169.74925 
+L 66.019887 169.278096 
+L 65.959888 168.807574 
+L 65.894702 168.337743 
+L 65.824339 167.868659 
+L 65.748807 167.40038 
+L 65.668115 166.932963 
+L 65.582273 166.466464 
+L 65.491291 166.00094 
+L 65.39518 165.536447 
+L 65.293953 165.073043 
+L 65.18762 164.610784 
+L 65.076197 164.149725 
+L 64.959695 163.689923 
+L 64.838129 163.231434 
+L 64.711514 162.774314 
+L 64.579865 162.318618 
+L 64.443199 161.864401 
+L 64.301531 161.411719 
+L 64.154879 160.960628 
+L 64.003262 160.511181 
+L 63.846697 160.063434 
+L 63.685203 159.61744 
+L 63.5188 159.173255 
+L 63.347509 158.730932 
+L 63.171349 158.290525 
+L 62.990344 157.852088 
+L 62.804514 157.415673 
+L 62.613882 156.981335 
+L 62.418471 156.549125 
+L 62.218306 156.119097 
+L 62.01341 155.691302 
+L 61.803809 155.265794 
+L 61.589527 154.842623 
+L 61.370592 154.42184 
+L 61.147029 154.003499 
+L 60.918866 153.587648 
+L 60.68613 153.174338 
+L 60.448851 152.763621 
+L 60.207056 152.355545 
+" clip-path="url(#p87901f3bfd)" style="fill: none; stroke: #2563eb; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2563eb" x="74.4" y="166.418979" transform="rotate(-0 74.4 166.418979)">θ</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #16a34a" x="130.848" y="193.298979" transform="rotate(-0 130.848 193.298979)">adjacent (next to θ)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(246.432 106.184358)">opposite</text>
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #dc2626" transform="translate(246.432 119.473303)">(across from θ)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(84.342854 61.535855) rotate(-31)">hypotenuse</text>
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(81.552008 78.615835) rotate(-31)">(longest, across</text>
+    <text style="font-size: 11px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(76.481297 97.065695) rotate(-31)">from the right angle)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p87901f3bfd">
+   <rect x="7.2" y="29.330979" width="349.44" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>
