@@ -1778,7 +1778,7 @@ Section 31 uses both formulas on a real route.
 
 ### 27. The Mission and the Kit
 
-Time to use everything at once. Over the next eight sections you'll run one project, **Survey Your World**, that starts in your own backyard and ends with sound coming out of your speakers. Each section starts with a **problem**, sets up the triangle or circle hiding in it, solves it by hand, then checks it in Python. Keep all the scripts in one folder, `survey/`; by the end you'll have a small personal toolkit.
+Time to use everything at once. Over the next seven sections you'll run one project, **Survey Your World**, that starts in your own backyard and ends with sound coming out of your speakers. Each section starts with a **problem**, sets up the triangle or circle hiding in it, solves it by hand, then checks it in Python. Keep all the scripts in one folder, `survey/`; by the end you'll have a small personal toolkit.
 
 ```mermaid
 flowchart LR
