@@ -1700,7 +1700,7 @@ import numpy as np
 fs = 8000                                  # samples per second
 t = np.arange(fs) / fs                     # one second of time
 x = np.sin(2*np.pi*440*t) + 0.5*np.sin(2*np.pi*660*t) + 0.2*np.sin(2*np.pi*1320*t)
-spectrum = np.abs(np.fft.rfft(x)) / (fs / 2)          # amplitude per frequency
+spectrum = np.abs(np.fft.rfft(x)) / (len(x) / 2)      # amplitude per frequency
 freqs = np.fft.rfftfreq(len(x), 1 / fs)
 for k in np.argsort(spectrum)[-3:][::-1]:
     print(f"{freqs[k]:6.0f} Hz  amplitude {spectrum[k]:.2f}")
