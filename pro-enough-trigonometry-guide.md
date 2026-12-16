@@ -2191,7 +2191,7 @@ $$
 Z_R = R, \qquad Z_L = j\omega L, \qquad Z_C = \frac{1}{j\omega C}
 $$
 
-The inductor's $j$ says its voltage leads its current by $90^\circ$; the capacitor's $1/j = -j$ says it lags by $90^\circ$. Ohm's law becomes $V = IZ$ with complex numbers: magnitudes divide, phases subtract.
+The inductor's $j$ says its voltage leads its current by $90^\circ$; the capacitor's $1/j = -j$ says it lags by $90^\circ$. Ohm's law becomes $V = IZ$ with complex numbers, so finding current ($I = V/Z$) means magnitudes divide and phases subtract.
 
 #### Worked example: a motor modeled as R and L in series
 
