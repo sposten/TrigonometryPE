@@ -1831,7 +1831,7 @@ $H = 1.60 + 20.0\tan 38^\circ = 1.60 + 20.0(0.7813) = 1.60 + 15.63 = 17.23\ \tex
 Real measurements have errors. How much does a $1^\circ$ error in $\theta$ change $H$? Recompute with $37^\circ$ and $39^\circ$, or use the slope of $\tan\theta$, which is $\sec^2\theta$ (per radian):
 
 $$
-\Delta H \approx d\sec^2\theta\,\Delta\theta = 20.0 \times 1.611 \times 0.01745 \approx 0.56\ \text{m per degree}
+\Delta H \approx d\sec^2\theta\,\Delta\theta = 20.0 \times 1.610 \times 0.01745 \approx 0.56\ \text{m per degree}
 $$
 
 The **relative** error in the triangle part, $d\tan\theta$, works out to $\Delta\theta/(\sin\theta\cos\theta) = 2\Delta\theta/\sin 2\theta$ (with $\Delta\theta$ in radians). It's smallest when $\sin 2\theta$ is biggest: at $\theta = 45^\circ$. **Field rule: step back until the angle is around $45^\circ$.** Steep angles (standing too close) blow up the error fast.
