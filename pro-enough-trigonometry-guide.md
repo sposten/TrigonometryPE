@@ -315,7 +315,7 @@ sqrt(3)/3 sqrt(2)/2
 
 #### Why it matters
 
-SOH-CAH-TOA only works for angles between $0^\circ$ and $90^\circ$, because a right triangle can't have an obtuse acute angle. But a robot joint can turn $200^\circ$, a wheel spins through thousands of degrees, and a wave's phase grows forever. The unit circle extends sine and cosine to **every** angle, including negative ones, and it's the single picture this whole guide hangs on.
+SOH-CAH-TOA only works for angles between $0^\circ$ and $90^\circ$, because a right triangle can't have an obtuse angle. But a robot joint can turn $200^\circ$, a wheel spins through thousands of degrees, and a wave's phase grows forever. The unit circle extends sine and cosine to **every** angle, including negative ones, and it's the single picture this whole guide hangs on.
 
 #### The idea
 
