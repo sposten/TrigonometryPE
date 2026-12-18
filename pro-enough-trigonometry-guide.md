@@ -2573,7 +2573,7 @@ Grouped by job. The section number says where the full story lives.
 - **13.** (a) $7\pi/6$, $11\pi/6$. (b) $\pi/3$, $4\pi/3$. (c) $0$, $\pi/2$, $\pi$. (d) $\pi/6$, $\pi/2$, $5\pi/6$, $7\pi/6$, $3\pi/2$, $11\pi/6$.
 - **14.** (a) $B = 70^\circ$, $a = 11.88$, $b = 19.46$. (b) Two: $B = 70.53^\circ$, $c = 7.66$; or $B = 109.47^\circ$, $c = 3.66$.
 - **15.** Angle $75^\circ$; about $16.61\ \text{km}$.
-- **16.** (a) SAS, law of cosines: $c = 16.52$. (b) ASA, angle sum then law of sines. (c) SSS, but $4 + 5 < 10$: no triangle.
+- **16.** (a) SAS, law of cosines: $c = 16.52$, $A = 24.79^\circ$, $B = 35.21^\circ$. (b) ASA, angle sum then law of sines: $C = 60^\circ$, $a = 10.61$, $b = 13.02$. (c) SSS, but $4 + 5 < 10$: no triangle.
 - **17.** (a) 84. (b) $60\sin 35^\circ = 34.41$. (c) 21.
 - **18.** About $15.8\ \text{N}$ at $52.2^\circ$.
 - **19.** (a) $10 - 10 = 0$. (b) $\cos\theta = 4/9$, $63.61^\circ$. (c) $56.3^\circ > 45^\circ$: outside.
