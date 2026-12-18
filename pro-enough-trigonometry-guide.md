@@ -2386,8 +2386,8 @@ Grouped by job. The section number says where the full story lives.
 
 ### A
 - **AAS, ASA, SAS, SSA, SSS:** Which three parts of a triangle you know (A = angle, S = side), in order around the triangle.
-- **Accelerometer:** Sensor measuring acceleration, including gravity's components.
 - **AC (Alternating Current):** Electric current that reverses direction sinusoidally.
+- **Accelerometer:** Sensor measuring acceleration, including gravity's components.
 - **Adjacent:** The leg of a right triangle next to the chosen angle.
 - **Ambiguous case:** SSA, where zero, one or two triangles fit the data.
 - **Amplitude:** Half the peak-to-trough height of a sinusoid.
@@ -2401,8 +2401,8 @@ Grouped by job. The section number says where the full story lives.
 
 ### B
 - **Baseline:** A carefully measured line that triangulation starts from.
-- **Beats (beat frequency):** Loudness wobble from two close tones, at $|f_1 - f_2|$.
 - **Bearing:** Direction in degrees clockwise from north.
+- **Beats (beat frequency):** Loudness wobble from two close tones, at $|f_1 - f_2|$.
 
 ### C
 - **Cardioid:** Heart-shaped curve $r = 1 + \cos\theta$.
@@ -2493,11 +2493,11 @@ Grouped by job. The section number says where the full story lives.
 - **Rotation matrix:** Matrix that rotates vectors (§20).
 
 ### S
-- **Semitone:** Musical step; frequency ratio $2^{1/12}$.
 - **Semi-perimeter:** Half a triangle's perimeter.
+- **Semitone:** Musical step; frequency ratio $2^{1/12}$.
 - **Shoelace formula:** Polygon area from corner coordinates.
-- **Sine:** Vertical coordinate of the unit-circle point; opposite over hypotenuse.
 - **Similar triangles:** Same angles, different size.
+- **Sine:** Vertical coordinate of the unit-circle point; opposite over hypotenuse.
 - **Sinusoid:** Any shifted, scaled sine wave.
 - **SOH-CAH-TOA:** Mnemonic for the right-triangle ratios.
 - **Spherical triangle:** Triangle of great-circle arcs; angles sum past $180^\circ$.
@@ -2505,8 +2505,8 @@ Grouped by job. The section number says where the full story lives.
 ### T
 - **Tangent:** Sine over cosine; slope.
 - **Total station:** Surveying instrument measuring angles and distances.
-- **Triangle inequality:** Any side is shorter than the other two combined.
 - **Traverse:** Chain of measured legs and bearings.
+- **Triangle inequality:** Any side is shorter than the other two combined.
 - **Triangulation / trilateration:** Locating points from angles / from distances.
 
 ### U
